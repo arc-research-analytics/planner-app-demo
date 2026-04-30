@@ -963,7 +963,7 @@ dialog menu {
 /* scrolls internally — without that cap it would explode the grid.      */
 
 @media (min-width: 1024px) {
-  main#app { max-width: 1320px; padding-top: 3rem; }
+  main#app { max-width: 1320px; padding-top: 2rem; }
 
   #main {
     display: grid;
@@ -973,7 +973,7 @@ dialog menu {
       "balances calendar"
       "summary  calendar";
     column-gap: 3rem;
-    row-gap: 3rem;
+    row-gap: 1.75rem;
     align-items: start;
   }
 

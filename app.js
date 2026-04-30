@@ -52,10 +52,6 @@ $('#theme-toggle').addEventListener('click', () => {
 async function init() {
   if (DEMO_MODE) {
     document.title = 'DepletionSked (demo)';
-    const banner = document.createElement('div');
-    banner.className = 'demo-banner';
-    banner.textContent = 'Demo mode: data is seeded and changes do not persist.';
-    document.body.prepend(banner);
   }
   await loadAll();
 }
